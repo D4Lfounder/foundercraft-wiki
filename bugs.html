@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Known Bugs - FounderCraft Wiki</title><meta name="description" content="Known FounderCraft bugs, their status, and workarounds.">
+<link rel="stylesheet" href="style.css?v=1798130730"></head><body><header><div class="nav"><a class="logo" href="index.html">⛏ FounderCraft Wiki</a>
+<a href="mobs/index.html">Mobs</a><a href="items/index.html">Items &amp; Blocks</a><a href="quests/index.html">Quests</a><a href="guides/index.html">Guides</a><a href="systems/index.html">Systems</a><a href="bugs.html">🐞 Bugs</a>
+<span class="sp"></span><form action="search.html"><input name="q" placeholder="Search the wiki..."></form></div></header><main><style>
+.bstats{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}.bstat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px}.bstat b{font-size:20px;display:block}
+.bug{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--bc);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.bug h3{margin:0 0 6px;font-size:17px}.bmeta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;font-size:12px}
+.bpill{border-radius:99px;padding:2px 10px;font-weight:700;background:var(--bc);color:#0d1410}.btag{border-radius:99px;padding:2px 10px;border:1px solid var(--line);color:var(--dim)}
+.bwork{background:rgba(255,255,255,.04);border-radius:8px;padding:8px 10px;margin-top:8px}.breport{display:inline-block;background:#5865f2;color:#fff;font-weight:700;border-radius:9px;padding:9px 16px;margin:4px 0 10px}
+.breport:hover{text-decoration:none;filter:brightness(1.1)}</style><h1>🐞 Known Bugs</h1>
+<p class="dim">Bugs we know about, what we're doing about them, and how to get around them until they're fixed. If your bug isn't here, tell us on Discord.</p>
+<a class="breport" href="https://discord.gg/mRYnQytMEs">Report a bug on Discord</a>
+<div class="bstats" id="stats"></div>
+<div class="ibar"><input class="filter" id="bq" placeholder="Search bugs..."><span class="tab on" data-s="all">All</span><span class="tab" data-s="open">Open</span><span class="tab" data-s="fixing">Being fixed</span><span class="tab" data-s="fixed">Fixed</span><span class="tab" data-s="notours">Not FounderCraft</span></div>
+<div id="bugs"><p class="dim">Loading bugs...</p></div>
+<script>
+const S={open:["Open","#ff6b6b"],fixing:["Being fixed","#ffb84d"],fixed:["Fixed","#5fd38d"],notours:["Not FounderCraft","#9aa7b8"]};
+const E=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let B=[],cur="all";
+function draw(){const q=document.getElementById("bq").value.toLowerCase();
+ const rows=B.filter(b=>(cur=="all"||b.status==cur)&&JSON.stringify(b).toLowerCase().includes(q));
+ document.getElementById("bugs").innerHTML=rows.map(b=>{const s=S[b.status]||S.open;
+  return `<div class="bug" style="--bc:${s[1]}"><h3>${E(b.title)}</h3><div class="bmeta"><span class="bpill">${s[0]}${b.fixed_in?" in "+E(b.fixed_in):""}</span>${b.area?`<span class="btag">${E(b.area)}</span>`:""}${b.reported?`<span class="btag">Reported ${E(b.reported)}</span>`:""}</div>
+  <div>${E(b.details)}</div>${b.workaround?`<div class="bwork"><b>What to do:</b> ${E(b.workaround)}</div>`:""}</div>`}).join("")||'<p class="dim">No bugs here.</p>';}
+fetch("bugs.json?"+Date.now()).then(r=>r.json()).then(j=>{B=j.bugs||[];
+ document.getElementById("stats").innerHTML=Object.keys(S).map(k=>`<div class="bstat" style="border-left:4px solid ${S[k][1]}"><b>${B.filter(b=>b.status==k).length}</b>${S[k][0]}</div>`).join("");draw();})
+ .catch(()=>document.getElementById("bugs").innerHTML='<p class="dim">Could not load the bug list.</p>');
+document.getElementById("bq").addEventListener("input",draw);
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));t.classList.add("on");cur=t.dataset.s;draw();});
+</script></main>
+<footer>FounderCraft v6.93.1 · <a href="https://www.curseforge.com/minecraft-bedrock/addons/foundercraft">Download on CurseForge</a> · <a href="https://discord.gg/mRYnQytMEs">Discord</a><br>This wiki is generated from the pack's own files.</footer></body></html>

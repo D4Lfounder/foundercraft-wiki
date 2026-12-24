@@ -1,0 +1,77 @@
+{
+  "_how_to_edit": "Add a bug by copying one of the blocks below. status: open, fixing, fixed or notours. fixed_in: version it was fixed in. Keep the newest bugs at the top.",
+  "bugs": [
+    {
+      "title": "Menus can't be closed on phone or controller",
+      "status": "fixed",
+      "fixed_in": "v6.93.1 (coming soon)",
+      "area": "Menus / UI",
+      "reported": "2026-12-21",
+      "details": "FounderCraft's custom menus had no X button. PC players could press Esc, but phone and some controller players were stuck until they closed the game.",
+      "workaround": "PC: press Esc. Update to v6.93.1 when it's out - every menu gets an X button in its top-right corner."
+    },
+    {
+      "title": "Double chest screen looks broken",
+      "status": "fixed",
+      "fixed_in": "v6.93.1 (coming soon)",
+      "area": "Chests",
+      "reported": "2026-12-24",
+      "details": "Normal (vanilla) double chests opened with a broken layout.",
+      "workaround": "Use single chests, Diamond or Founderite chests, or ME storage until v6.93.1."
+    },
+    {
+      "title": "Growing crops show a code name like tile.founder:tomato_crop.name",
+      "status": "fixed",
+      "fixed_in": "v6.93.1 (coming soon)",
+      "area": "Farming",
+      "reported": "2026-12-24",
+      "details": "70 crop blocks had no display name, so looking at them showed the internal code instead of the name.",
+      "workaround": "Only the name is wrong - the crops grow and harvest normally."
+    },
+    {
+      "title": "Iron Chest and Ender Storage use the old chest screen",
+      "status": "open",
+      "fixed_in": "",
+      "area": "Chests",
+      "reported": "2026-12-12",
+      "details": "These two still use the older paged chest screen instead of the new Java-style one. They work normally.",
+      "workaround": "Nothing needed - they work, they just look older."
+    },
+    {
+      "title": "Molang errors about offhand_parity / offhand_trident_active in the content log",
+      "status": "notours",
+      "fixed_in": "",
+      "area": "Content log",
+      "reported": "2026-12-24",
+      "details": "These errors come from Mojang's own experimental offhand pack (offhand_parity), not from FounderCraft. FounderCraft doesn't change the player model or those animations.",
+      "workaround": "Safe to ignore. They may stop if the experimental offhand option is turned off for the world."
+    },
+    {
+      "title": "Pets take damage and die inside blocks when you turn",
+      "status": "fixed",
+      "fixed_in": "v6.92.2",
+      "area": "Pets",
+      "reported": "2026-12-15",
+      "details": "Equipped pets could be moved into walls or the ground, take suffocation damage and respawn.",
+      "workaround": "Update to v6.92.2 or newer."
+    },
+    {
+      "title": "Giant Scorpion, Giant Scarab and Magma Crab legs don't animate",
+      "status": "fixed",
+      "fixed_in": "v6.92.1",
+      "area": "Mobs",
+      "reported": "2026-12-15",
+      "details": "Some leg animations started with a + sign, which Minecraft's animation language doesn't allow.",
+      "workaround": "Update to v6.92.1 or newer."
+    },
+    {
+      "title": "Wedding Ring recipe crafts an Engagement Ring",
+      "status": "fixed",
+      "fixed_in": "v6.92.1",
+      "area": "Crafting",
+      "reported": "2026-12-15",
+      "details": "Both rings had the same recipe. The Wedding Ring now has diamond, amethyst shard, diamond on the top row.",
+      "workaround": "Update to v6.92.1 or newer."
+    }
+  ]
+}
