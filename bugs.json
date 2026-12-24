@@ -4,25 +4,34 @@
     {
       "title": "Menus can't be closed on phone or controller",
       "status": "fixed",
-      "fixed_in": "v6.93.3 (coming soon)",
+      "fixed_in": "v6.93.3",
       "area": "Menus / UI",
       "reported": "2026-12-21",
       "details": "FounderCraft's custom menus had no X button. PC players could press Esc, but phone and some controller players were stuck until they closed the game.",
-      "workaround": "PC: press Esc. Update to v6.93.3 when it's out - every menu gets an X button in its top-right corner."
+      "workaround": "Update to v6.93.3 - every menu now has a solid X button in its top-right corner."
+    },
+    {
+      "title": "Menu X button is hard to see",
+      "status": "fixed",
+      "fixed_in": "v6.93.3",
+      "area": "Menus / UI",
+      "reported": "2026-12-24",
+      "details": "The X on menus like the ME Terminal was thin and see-through over the world.",
+      "workaround": "Update to v6.93.3 - it's now a solid button with a red X."
     },
     {
       "title": "Double chest screen looks broken",
       "status": "fixed",
-      "fixed_in": "v6.93.3 (coming soon)",
+      "fixed_in": "v6.93.3",
       "area": "Chests",
       "reported": "2026-12-24",
       "details": "Normal (vanilla) double chests opened with a broken layout.",
-      "workaround": "Use single chests, Diamond or Founderite chests, or ME storage until v6.93.3."
+      "workaround": "Update to v6.93.3."
     },
     {
       "title": "Growing crops show a code name like tile.founder:tomato_crop.name",
       "status": "fixed",
-      "fixed_in": "v6.93.3 (coming soon)",
+      "fixed_in": "v6.93.3",
       "area": "Farming",
       "reported": "2026-12-24",
       "details": "70 crop blocks had no display name, so looking at them showed the internal code instead of the name.",
