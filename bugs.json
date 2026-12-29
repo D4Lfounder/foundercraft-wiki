@@ -4,20 +4,20 @@
     {
       "title": "Some armor is invisible when worn (Space Suit, Goggles, crowns)",
       "status": "fixed",
-      "fixed_in": "v6.93.4",
+      "fixed_in": "v6.93.5",
       "area": "Armor",
       "reported": "2026-12-29",
       "details": "The Space Suit set, Engineer's Goggles and the Phoenix, Carminite and Creation Crowns had no worn model, so they didn't show on the player. All other armor shows normally.",
-      "workaround": "Update to v6.93.4. The armor still protected you - it just wasn't visible."
+      "workaround": "Update to v6.93.5. The armor still protected you - it just wasn't visible."
     },
     {
       "title": "Drone arms and Clockwork Companion arms look wrong",
       "status": "fixed",
-      "fixed_in": "v6.93.4",
+      "fixed_in": "v6.93.5",
       "area": "Mobs",
       "reported": "2026-12-29",
       "details": "Parts of these models pointed past the edge of their texture, so the arms could show stray or blank pixels.",
-      "workaround": "Update to v6.93.4. They work normally either way."
+      "workaround": "Update to v6.93.5. They work normally either way."
     },
     {
       "title": "Menus can't be closed on phone or controller",
