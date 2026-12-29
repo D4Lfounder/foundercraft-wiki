@@ -2,6 +2,15 @@
   "_how_to_edit": "Add a bug by copying one of the blocks below. status: open, fixing, fixed or notours. fixed_in: version it was fixed in. Keep the newest bugs at the top.",
   "bugs": [
     {
+      "title": "Some armor is invisible when worn (Space Suit, Goggles, crowns)",
+      "status": "fixed",
+      "fixed_in": "v6.93.4",
+      "area": "Armor",
+      "reported": "2026-12-29",
+      "details": "The Space Suit set, Engineer's Goggles and the Phoenix, Carminite and Creation Crowns had no worn model, so they didn't show on the player. All other armor shows normally.",
+      "workaround": "Update to v6.93.4. The armor still protected you - it just wasn't visible."
+    },
+    {
       "title": "Menus can't be closed on phone or controller",
       "status": "fixed",
       "fixed_in": "v6.93.3",
@@ -26,7 +35,7 @@
       "area": "Chests",
       "reported": "2026-12-24",
       "details": "Normal (vanilla) double chests opened with a broken layout.",
-      "workaround": "Update to v6.93.3."
+      "workaround": "Update to v6.93.3 or newer. If it still looks broken, remove the old FounderCraft from your packs and import the newest file."
     },
     {
       "title": "Growing crops show a code name like tile.founder:tomato_crop.name",
