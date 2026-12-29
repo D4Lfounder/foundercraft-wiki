@@ -2,22 +2,31 @@
   "_how_to_edit": "Add a bug by copying one of the blocks below. status: open, fixing, fixed or notours. fixed_in: version it was fixed in. Keep the newest bugs at the top.",
   "bugs": [
     {
+      "title": "FounderCraft menus lag for a moment before opening",
+      "status": "fixed",
+      "fixed_in": "v6.93.6",
+      "area": "Menus / UI",
+      "reported": "2026-12-29",
+      "details": "Every menu was building all of the pack's menu layouts at once, and replayed Minecraft's open animation between menus.",
+      "workaround": "Update to v6.93.6 - menus open much faster."
+    },
+    {
       "title": "Some armor is invisible when worn (Space Suit, Goggles, crowns)",
       "status": "fixed",
-      "fixed_in": "v6.93.5",
+      "fixed_in": "v6.93.6",
       "area": "Armor",
       "reported": "2026-12-29",
       "details": "The Space Suit set, Engineer's Goggles and the Phoenix, Carminite and Creation Crowns had no worn model, so they didn't show on the player. All other armor shows normally.",
-      "workaround": "Update to v6.93.5. The armor still protected you - it just wasn't visible."
+      "workaround": "Update to v6.93.6. The armor still protected you - it just wasn't visible."
     },
     {
       "title": "Drone arms and Clockwork Companion arms look wrong",
       "status": "fixed",
-      "fixed_in": "v6.93.5",
+      "fixed_in": "v6.93.6",
       "area": "Mobs",
       "reported": "2026-12-29",
       "details": "Parts of these models pointed past the edge of their texture, so the arms could show stray or blank pixels.",
-      "workaround": "Update to v6.93.5. They work normally either way."
+      "workaround": "Update to v6.93.6. They work normally either way."
     },
     {
       "title": "Menus can't be closed on phone or controller",
