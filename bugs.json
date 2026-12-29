@@ -11,6 +11,15 @@
       "workaround": "Update to v6.93.4. The armor still protected you - it just wasn't visible."
     },
     {
+      "title": "Drone arms and Clockwork Companion arms look wrong",
+      "status": "fixed",
+      "fixed_in": "v6.93.4",
+      "area": "Mobs",
+      "reported": "2026-12-29",
+      "details": "Parts of these models pointed past the edge of their texture, so the arms could show stray or blank pixels.",
+      "workaround": "Update to v6.93.4. They work normally either way."
+    },
+    {
       "title": "Menus can't be closed on phone or controller",
       "status": "fixed",
       "fixed_in": "v6.93.3",
