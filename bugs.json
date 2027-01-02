@@ -2,6 +2,51 @@
   "_how_to_edit": "Add a bug by copying one of the blocks below. status: open, fixing, fixed or notours. fixed_in: version it was fixed in. Keep the newest bugs at the top.",
   "bugs": [
     {
+      "title": "Grappling hook can be spammed to fly",
+      "status": "fixed",
+      "fixed_in": "v6.93.7",
+      "area": "Tools",
+      "reported": "2027-01-02",
+      "details": "It had no cooldown and could be fired again mid-air forever.",
+      "workaround": "Update to v6.93.7 - 1.5s cooldown and 2 hooks max before you land."
+    },
+    {
+      "title": "Vitality perk hearts don't stay",
+      "status": "fixed",
+      "fixed_in": "v6.93.7",
+      "area": "Player Levels",
+      "reported": "2027-01-02",
+      "details": "The extra hearts were a short effect re-added every few seconds, so they could drop off and come back empty.",
+      "workaround": "Update to v6.93.7 - Vitality hearts are now permanent."
+    },
+    {
+      "title": "Floating ore blocks in the Crystal Caverns",
+      "status": "fixed",
+      "fixed_in": "v6.93.7",
+      "area": "Realms",
+      "reported": "2027-01-02",
+      "details": "Ores were placed after the caves were carved, so some landed in mid-air.",
+      "workaround": "Update to v6.93.7 - ores now only generate inside rock (new chunks only)."
+    },
+    {
+      "title": "Realm portal sends you straight back into the realm",
+      "status": "fixed",
+      "fixed_in": "v6.93.7",
+      "area": "Realms",
+      "reported": "2027-01-02",
+      "details": "Arriving back home before the area loaded released the portal lock while you stood in the portal.",
+      "workaround": "Update to v6.93.7. Until then, step out of the portal right after you arrive."
+    },
+    {
+      "title": "Implants don't say what they do until crafted",
+      "status": "fixed",
+      "fixed_in": "v6.93.7",
+      "area": "Cyberware",
+      "reported": "2027-01-02",
+      "details": "The item only showed its name until the implant was rolled.",
+      "workaround": "Update to v6.93.7 - implants show their effect, slot, humanity and power cost before crafting."
+    },
+    {
       "title": "FounderCraft menus lag for a moment before opening",
       "status": "fixed",
       "fixed_in": "v6.93.6",
