@@ -6,4 +6,4 @@
 <script>fetch('search.json').then(r=>r.json()).then(I=>{const q=document.getElementById('q'),r=document.getElementById('r');q.value=new URLSearchParams(location.search).get('q')||'';
 const go=()=>{const s=q.value.toLowerCase().trim();if(!s){r.innerHTML='';return}const m=I.filter(x=>x.n.toLowerCase().includes(s)).sort((a,b)=>a.n.toLowerCase().indexOf(s)-b.n.toLowerCase().indexOf(s)).slice(0,150);
 r.innerHTML='<p class=dim>'+m.length+' results</p><table>'+m.map(x=>`<tr><td><a href="${x.u}">${x.n}</a></td><td class=dim>${x.t}</td></tr>`).join('')+'</table>'};q.oninput=go;go()})</script></main>
-<footer>FounderCraft v6.94.6 · <a href="https://www.curseforge.com/minecraft-bedrock/addons/foundercraft">Download on CurseForge</a> · <a href="https://discord.gg/mRYnQytMEs">Discord</a><br>This wiki is generated from the pack's own files.</footer></body></html>
+<footer>FounderCraft v6.94.7 · <a href="https://www.curseforge.com/minecraft-bedrock/addons/foundercraft">Download on CurseForge</a> · <a href="https://discord.gg/mRYnQytMEs">Discord</a><br>This wiki is generated from the pack's own files.</footer></body></html>
